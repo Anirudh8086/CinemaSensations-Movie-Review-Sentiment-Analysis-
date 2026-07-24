@@ -1,0 +1,93 @@
+{% extends 'common.html' %}
+{% load static %}
+{% block header %}
+<div class="hero user-hero">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12">
+				<div class="hero-ct">
+					<h1>Register</h1>
+					<ul class="breadcumb">
+						<li class="active"><a href="#">Home</a></li>
+						<li> <span class="ion-ios-arrow-right"></span>Register</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="page-single">
+	<div class="container">
+		<div class="row ipad-width">
+			<div class="col-md-3 col-sm-12 col-xs-12">
+				<!-- <div class="user-information">
+					<div class="user-img">
+						<a href="#"><img src="images/uploads/user-img.png" alt=""><br></a>
+						<a href="#" class="redbtn">Change avatar</a>
+					</div>
+					<div class="user-fav">
+						<p>Account Details</p>
+						<ul>
+							<li  class="active"><a href="userprofile.html">Profile</a></li>
+							<li><a href="userfavoritelist.html">Favorite movies</a></li>
+							<li><a href="userrate.html">Rated movies</a></li>
+						</ul>
+					</div>
+					<div class="user-fav">
+						<p>Others</p>
+						<ul>
+							<li><a href="#">Change password</a></li>
+							<li><a href="#">Log out</a></li>
+						</ul>
+					</div>
+				</div> -->
+			</div>
+			<div class="col-md-12 col-sm-12 col-xs-12">
+				<div class="form-style-1 user-pro" action="#">
+					<form method="post" class="user">
+                        {% csrf_token %}
+						<h4>Register</h4>
+						<div class="row">
+							<div class="col-md-6 form-it">
+								<label>Username</label>
+								<input type="text"name="name" placeholder="Enter Your Name">
+							</div>
+							<div class="col-md-6 form-it">
+								<label>image</label>
+								<input type="file" style="width:100%;" name="image">
+							</div>
+						</div>
+                        <div class="row">
+							<!-- <div class="col-md-6 form-it">
+								<label>Address</label>
+								<input type="text" name="address" placeholder="Address">
+							</div> -->
+							<div class="col-md-12 form-it">
+								<label>Phone Number</label>
+								<input type="text" maxlength="10" minlength="10" name="phone" placeholder="Phone Number">
+							</div>
+						</div>
+                        <div class="row">
+							<div class="col-md-6 form-it">
+								<label>Email</label>
+								<input type="email" name="email" placeholder="Email">
+							</div>
+							<div class="col-md-6 form-it">
+								<label>Password</label>
+								<input type="text"  minlength="8" name="password" placeholder="Password">
+							</div>
+						</div>
+						
+						<div class="row">
+							<div class="col-md-2">
+								<input class="submit" type="submit" value="Register">
+							</div>
+						</div>	
+					</form>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+{% endblock %}
